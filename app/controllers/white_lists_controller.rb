@@ -1,3 +1,4 @@
+
 # view dir名 → controller名
 # view file名 -> Action名
 class WhiteListsController < ApplicationController
