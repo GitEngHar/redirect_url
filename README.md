@@ -1,24 +1,14 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Overview
 
-Things you may want to cover:
+The system offers some URL functions  
 
-* Ruby version
+## Function
 
-* System dependencies
+- 302 status redirect to setting your option
 
-* Configuration
+## Quick Start
 
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+1. Start Server: `rails server`
+2. Setting White List
